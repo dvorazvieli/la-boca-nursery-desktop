@@ -1,0 +1,34 @@
+﻿<Page x:Class="MyProgectDV.UI.ChangePass"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MyProgectDV.UI"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ChangePass">
+
+    <Grid Background="White">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Column="1" Grid.Row="1" Grid.RowSpan="2" MaxWidth="200">
+            <TextBlock FontSize="20" Margin="5" Text="החלף סיסמה" TextAlignment="Center" Background="MistyRose" FlowDirection="RightToLeft" Opacity="0.6"/>
+            <TextBlock Text="סיסמה" FlowDirection="RightToLeft" FontSize="10"/>
+            <TextBox x:Name="tbP"/>
+        </StackPanel>
+        <WrapPanel Margin="9" Background="White" Grid.Row="2" Grid.Column="1" MaxWidth="180">
+            <Button Content = "ביטול" Background="White" BorderBrush="Black" Margin="5,5" Width="50" Click="MenuItem_Click_2"/>
+            <Button Content = "ללא" Background="White" BorderBrush="Black" Margin="5,5" Width="50" Click="MenuItem_Click_1"/>
+            <Button Content = "בחר" Background="White" BorderBrush="Black" Margin="5,5" Width="50" Click="MenuItem_Click"/>
+        </WrapPanel>
+    </Grid>
+</Page>

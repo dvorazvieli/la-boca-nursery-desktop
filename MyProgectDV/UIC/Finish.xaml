@@ -1,0 +1,25 @@
+﻿<Page x:Class="MyProgectDV.UIC.Finish"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MyProgectDV.UIC"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="297"
+      Title="Finish">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="3*"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="1">
+            <TextBlock FontSize="25" FontStyle="Italic" Foreground="Pink" TextAlignment="Center">ההזמנה בוצעה בהצלחה </TextBlock>
+            <TextBlock FontSize="15" FontStyle="Italic" Foreground="OliveDrab" TextAlignment="Center">:תודה שבחרת</TextBlock>
+            <Image Source="/Pictures/תמונות לפרויקט דבורה/לוגו/לוגו בקטן.png" Margin="20,0" />
+            <TextBlock FontSize="15" FontStyle="Italic" Foreground="Pink" TextAlignment="Center">0534186593</TextBlock>
+            <TextBlock FontSize="15" FontStyle="Italic" Foreground="Pink" TextAlignment="Center">laboca@gmail.com</TextBlock>
+        </StackPanel>
+    </Grid>
+</Page>

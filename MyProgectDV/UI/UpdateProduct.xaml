@@ -1,0 +1,102 @@
+﻿<Page x:Class="MyProgectDV.UI.UpdateProduct"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MyProgectDV.UI"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="UpdateProduct">
+
+    <Page.Resources>
+        <DataTemplate x:Key="templateProducts" DataType="Products">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="100"/>
+                    <ColumnDefinition Width="140"/>
+                    <ColumnDefinition Width="80"/>
+                    <ColumnDefinition Width="60"/>
+                    <ColumnDefinition Width="120"/>
+                </Grid.ColumnDefinitions>
+                <Button Content="הסר" Grid.Column="4" BorderBrush="OliveDrab" Background="White" Click="Button_Click_1"/>
+                <TextBlock Grid.Column="3" FlowDirection="RightToLeft" Text="{Binding IdProduct}" HorizontalAlignment="Center"/>
+                <TextBlock Grid.Column="1" FlowDirection="RightToLeft" Text="{Binding name}" HorizontalAlignment="Center"/>
+                <TextBlock Grid.Column="2" FlowDirection="RightToLeft" Text="{Binding price}" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="tbamount2" TextAlignment="Center">
+                <Button x:Name="b1" Background="White" Click="plus_Click">
+                    <Button.Content>
+                        <TextBlock Text="+" HorizontalAlignment="Right" TextAlignment="Center" MinWidth="30"/>
+                    </Button.Content>
+                </Button>
+                <TextBlock x:Name="tbamount" Text="{Binding stock}" TextAlignment="Center"/>              
+                <Button x:Name="b2" Background="White" Click="minus_Click">
+                    <Button.Content>
+                        <TextBlock Text="-" HorizontalAlignment="Right" TextAlignment="Center" MinWidth="30"/>
+                    </Button.Content>
+                </Button>                
+                </TextBlock>
+            </Grid>
+        </DataTemplate>
+    </Page.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="1.8*"/>
+            <ColumnDefinition Width="0.2*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1.5*"/>
+            <RowDefinition Height="6*"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <ListView Grid.Row="1" Grid.Column="1" x:Name="lvAllProducts" ItemTemplate="{StaticResource templateProducts}"></ListView>
+        <Grid Grid.Column="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="1.5*"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <WrapPanel Grid.Column="0" Margin="0,10" Grid.ColumnSpan="2">
+                <TextBox x:Name="tbS" Margin="15,0" MinWidth="180" FlowDirection="RightToLeft" MaxHeight="30"/>
+                <Button x:Name="bS" Click="bS_Click">
+                    <Button.BorderBrush>
+                        <ImageBrush/>
+                    </Button.BorderBrush>
+                    <Button.Background>
+                        <ImageBrush/>
+                    </Button.Background>
+                    <Image Source="/Pictures/תמונות לפרויקט דבורה/איקונים/search_24dp.png"/>
+                </Button>
+            </WrapPanel>
+            <Grid Grid.Row="1" Grid.ColumnSpan="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" FlowDirection="RightToLeft" HorizontalAlignment="Center">כמות</TextBlock>
+                <TextBlock Grid.Column="2" FlowDirection="RightToLeft" HorizontalAlignment="Center">מחיר</TextBlock>
+                <TextBlock Grid.Column="1" FlowDirection="RightToLeft" HorizontalAlignment="Center">שם</TextBlock>
+                <TextBlock Grid.Column="3" FlowDirection="RightToLeft" HorizontalAlignment="Center">קוד</TextBlock>
+            </Grid>
+        </Grid>
+        <StackPanel Grid.Row="2" Grid.Column="1">
+            <Button x:Name="btWish" Click="Button_Click" Margin="150,15" MaxWidth="80">
+                <Button.BorderBrush>
+                    <ImageBrush/>
+                </Button.BorderBrush>
+                <Button.Background>
+                    <ImageBrush/>
+                </Button.Background>
+                <TextBlock HorizontalAlignment="Center" Text="הוסף מוצר" FontSize="15" Foreground="OliveDrab" Margin="0,0,0,5"/>
+            </Button>
+        </StackPanel>
+    </Grid>
+</Page>

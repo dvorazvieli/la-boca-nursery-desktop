@@ -1,0 +1,29 @@
+﻿<Page x:Class="MyProgectDV.ManagerManePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MyProgectDV"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ManagerManePage">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition  Width="5*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Pictures/תמונות לפרויקט דבורה/דף רקע פורח.png" Opacity="0.4"/>
+        </Grid.Background>
+        <StackPanel Grid.Column="0">
+            <MenuItem Header="לקוחות" FontSize="12" FontWeight="Bold" Click="MenuItem_Click_1" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+            <MenuItem Header="מוצרים" FontSize="12" FontWeight="Bold" Click="MenuItem_Click_3" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+            <MenuItem Header="הזמנות" FontSize="12" FontWeight="Bold" Click="MenuItem_Click_6" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+            <MenuItem Header="דף ברכה" FontSize="12" FontWeight="Bold" Click="MenuItem_Click_5" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+            <MenuItem Header="ערים" FontSize="12" FontWeight="Bold" Click="MenuItem_Click_7" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+            <MenuItem Header="סיסמה" FontSize="12" FontWeight="Bold" Click="MenuItem_Click_4" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+            <MenuItem Header="דף הבית" FontSize="12" FontWeight="Bold" Click="MenuItem_Click" Margin="0,5" HorizontalAlignment="Center" Foreground="OliveDrab"/>
+        </StackPanel>
+        <Frame Grid.Column="1" x:Name="f3"/>
+    </Grid>
+</Page>

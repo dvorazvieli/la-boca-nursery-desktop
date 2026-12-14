@@ -1,0 +1,34 @@
+﻿<Page x:Class="MyProgectDV.UI.OrderSendungDetails"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MyProgectDV.UI"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="OrderSendungDetails">
+
+    <Page.Resources>
+        <ResourceDictionary Source="Dictionary1.xaml"/>
+    </Page.Resources>
+
+    <Grid Background="White">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <StackPanel x:Name="stpCustomer" Grid.Column="1" Margin="20">
+            <TextBlock Text=" כתובת" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="tbName" FontWeight="Normal" HorizontalAlignment="Center"/>
+            <TextBlock Text=" עיר" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="tbLname" FontWeight="Normal" HorizontalAlignment="Center"/>
+            <TextBlock Text=" מחיר" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="tbPhone" Text=" ₪50 דמי משלוח" FontWeight="Normal" HorizontalAlignment="Center"/>
+            <TextBlock HorizontalAlignment="Center" Text="כרטיס נבחר"/>
+            <Image Height="70" Width="70" x:Name="imgC"/>
+            <TextBlock x:Name="t1" Text="טקסט" HorizontalAlignment="Center"/>
+            <TextBlock TextWrapping="Wrap" x:Name="tbText" FontWeight="Normal" HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Page>
