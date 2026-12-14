@@ -4,6 +4,8 @@ A Windows desktop application for a plant nursery: customers browse the catalog,
 
 High-school matriculation (Bagrut) final project in software engineering, 6 study units (2024). Written entirely by hand, without AI tools. The interface is in Hebrew (RTL).
 
+> **Two versions of the same system.** Two years later I rebuilt La Boca from scratch as a full-stack web store with Node.js, Express and MongoDB: [la-boca-nursery-store](https://github.com/dvorazvieli/la-boca-nursery-store).
+
 ![Store](screenshots/store.png)
 
 ## Features
